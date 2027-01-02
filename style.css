@@ -1,0 +1,71 @@
+/* Цвета берутся из темы Telegram. Вне Telegram работают запасные цвета. */
+:root {
+  --bg: var(--tg-theme-bg-color, #ffffff);
+  --text: var(--tg-theme-text-color, #000000);
+  --hint: var(--tg-theme-hint-color, #8e8e93);
+  --button: var(--tg-theme-button-color, #2481cc);
+  --button-text: var(--tg-theme-button-text-color, #ffffff);
+  --panel: var(--tg-theme-secondary-bg-color, #f0f0f0);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 12px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+h1 { margin: 0 0 8px; font-size: 22px; }
+
+#status { color: var(--hint); font-size: 14px; }
+
+#code, #output {
+  width: 100%;
+  font-family: Menlo, "SF Mono", monospace;
+  font-size: 16px; /* 16px и больше: iPad не увеличивает страницу при вводе */
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 10px;
+  border: none;
+}
+
+#code {
+  height: 45vh;
+  resize: vertical;
+  tab-size: 4;
+}
+
+.buttons { display: flex; gap: 8px; margin: 10px 0; }
+
+button {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--button);
+  color: var(--button-text);
+}
+
+button.secondary { background: var(--panel); color: var(--text); }
+
+#output {
+  min-height: 80px;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.error { color: #e53935; }
+.info { color: var(--hint); }

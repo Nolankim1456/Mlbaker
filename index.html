@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Python в Telegram</title>
+  <!-- Скрипт Telegram для мини-приложений -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Python</h1>
+    <span id="status">Этап 1</span>
+  </header>
+
+  <!-- Пока простое поле. Настоящий редактор CodeMirror появится на этапе 3 -->
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off">print("Привет из Telegram!")</textarea>
+
+  <div class="buttons">
+    <button id="run">▶ Запустить</button>
+    <button id="clear" class="secondary">Очистить вывод</button>
+  </div>
+
+  <pre id="output"></pre>
+
+  <script src="app.js"></script>
+</body>
+</html>
